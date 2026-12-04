@@ -4,4 +4,4 @@ services:
   web:
     image: zenuxstudio/node-app:latest
     ports:
-      - "8000:8000"
+      - "8005:8005"
